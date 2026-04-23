@@ -1,0 +1,2 @@
+{"runId":"local_2026-04-22T13-51-05-498Z","projectName":"Mi Arcana Tarot","timestamp":"2026-04-22T13:51:05.498Z","branch":"main","commit":"5c5c26c","total":33,"passed":33,"failed":0,"flaky":0,"skipped":0,"passRate":100,"duration":19339}
+{"runId":"local_2026-04-22T16-03-14-386Z","projectName":"Mi Arcana Tarot","timestamp":"2026-04-22T16:03:14.386Z","branch":"main","commit":"5c5c26c","total":66,"passed":60,"failed":0,"flaky":0,"skipped":6,"passRate":90.91,"duration":51603}
